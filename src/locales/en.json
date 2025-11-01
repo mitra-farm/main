@@ -1,0 +1,218 @@
+{
+	"onboarding": {
+		"welcome_title": "Welcome to Kisan Mitra",
+		"welcome_description": "Your AI-powered farming companion. Let's set up your farm location for personalized insights and recommendations.",
+		"detect_location_button": "Detect my location",
+		"enter_manually_button": "Enter manually",
+		"choose_language_title": "Choose Your Language",
+		"choose_language_description": "Select your preferred language for the best farming experience",
+		"english_name": "English",
+		"hindi_name": "Hindi",
+		"marathi_name": "Marathi"
+	},
+	"dashboard": {
+		"welcome_message": "Welcome back, Farmer!",
+		"farm_overview_title": "Farm Overview",
+		"yield_prediction": "Yield Prediction",
+		"profit_forecast": "Profit Forecast",
+		"excellent": "Excellent",
+		"high_profit": "High Profit",
+		"vs_last_season": "vs last season",
+		"todays_action_plan": "Today's Action Plan",
+		"irrigation_alert": "Irrigation Alert",
+		"irrigation_alert_desc": "Soil moisture is low, increase watering by 15%",
+		"water_now": "Water Now",
+		"pest_warning": "Pest Warning",
+		"pest_warning_desc": "Monitor for Soybean Aphids or Mustard Sawfly.",
+		"inspect": "Inspect",
+		"growth_optimization": "Growth Optimization",
+		"growth_optimization_desc": "Apply Sulphur for better oil content and yield",
+		"schedule": "Schedule"
+	},
+	"crop_planner": {
+		"title": "Crop Planner",
+		"subtitle": "Simulate crop outcomes and optimize your farming decisions with AI insights",
+		"plan_next_crop": "Plan Your Next Crop",
+		"select_crop_type": "Select Crop Type",
+		"choose_crop_placeholder": "Choose a crop to simulate",
+		"planting_season": "Planting Season",
+		"select_planting_placeholder": "Select planting time",
+		"current_season": "Current Season (October 2024)",
+		"next_season": "Next Season (March 2025)",
+		"monsoon_season": "Monsoon Season (June 2025)",
+		"analyzing": "Analyzing Crop Potential...",
+		"simulate_outcome": "Simulate Crop Outcome",
+		"simulation": "Simulation",
+		"financial_loss": "Financial Loss Expected",
+		"high_profit_potential": "High Profit Potential",
+		"moderate_returns": "Modest Profit Expected",
+		"try_another_crop": "Try Another Crop",
+		"financial_projection": "Financial Projection",
+		"expected_profit_loss": "Expected profit/loss per acre",
+		"yield_prediction": "Yield Prediction",
+		"smart_growth_plan": "Smart Growth Plan",
+		"fertilization": "Fertilization",
+		"irrigation": "Irrigation",
+		"pest_control": "Pest Control",
+		"view_actual_result": "View Actual Result",
+		"profitable_alternatives": "💡 Profitable Alternatives",
+		"optimization_tips": "🚀 Optimization Tips",
+		"crops": {
+			"soybean": "Soybean",
+			"sesamum": "Sesamum",
+			"linseed": "Linseed",
+			"rapeseed_mustard": "Rapeseed & Mustard",
+			"groundnut": "Groundnut"
+		},
+		"growth_text": {
+			"linseed": {
+				"fertilization": "Top-dress Nitrogen 40 days after sowing",
+				"irrigation": "Critical watering at flowering and pod formation",
+				"pest_control": "Monitor for flax bud fly and powdery mildew"
+			},
+			"soybean": {
+				"fertilization": "Apply phosphorus-rich fertilizer at flowering stage",
+				"irrigation": "Maintain optimal soil moisture during pod development",
+				"pest_control": "Regular monitoring for pod borer, use integrated pest management"
+			},
+			"sesamum": {
+				"fertilization": "Top-dress with Nitrogen and Potash at 30 days",
+				"irrigation": "Critical watering at flowering and pod setting",
+				"pest_control": "Monitor for jassids, leaf webber, and gall fly"
+			},
+			"rapeseed_mustard": {
+				"fertilization": "Apply sulphur at sowing and top-dress nitrogen before flowering",
+				"irrigation": "Critical irrigation at flowering and siliqua formation stages",
+				"pest_control": "Monitor for mustard sawfly and aphids during early stages"
+			},
+			"groundnut": {
+				"fertilization": "Apply calcium and gypsum at pegging stage for better pod development",
+				"irrigation": "Light irrigation during flowering, avoid waterlogging",
+				"pest_control": "Monitor for leaf miner and thrips, apply preventive sprays"
+			},
+			"default": {
+				"fertilization": "Balanced NPK application based on soil test results",
+				"irrigation": "Efficient drip irrigation to conserve water",
+				"pest_control": "Preventive spray schedule based on weather conditions"
+			}
+		},
+		"alternatives": {
+			"linseed": {
+				"rapeseed_mustard_reason": "Better oil yield and market prices in current season",
+				"groundnut_reason": "High market demand and favorable weather conditions"
+			}
+		},
+		"optimizations": {
+			"soybean": [
+				"Seed treatment with rhizobium for better nitrogen fixation",
+				"Intercropping with maize can increase overall farm profit by 25%",
+				"Market timing: Harvest in January for best pricing"
+			]
+		}
+	},
+	"resources": {
+		"title": "Government Resources",
+		"subtitle": "Discover and apply for government schemes designed to support Indian farmers",
+		"search_placeholder": "Search schemes by name, category, or benefits...",
+		"active_schemes": "Active Schemes",
+		"max_benefit": "Max Benefit",
+		"beneficiaries": "Beneficiaries",
+		"support": "Support",
+		"apply_now": "Apply Now",
+		"deadline": "Deadline",
+		"enrolled": "enrolled",
+		"no_schemes_found": "No schemes found",
+		"no_schemes_desc": "Try searching with different keywords or browse all available schemes.",
+		"show_all_schemes": "Show All Schemes",
+		"schemes": {
+			"1": {
+				"title": "PM-KISAN Samman Nidhi",
+				"category": "Financial Support",
+				"status": "Active",
+				"description": "Direct income support of ₹6,000 per year to small and marginal farmers",
+				"amount": "₹6,000/year",
+				"eligibility": "Small & Marginal Farmers"
+			},
+			"2": {
+				"title": "Crop Insurance Scheme (PMFBY)",
+				"category": "Insurance",
+				"status": "Active",
+				"description": "Comprehensive crop insurance coverage against natural calamities",
+				"amount": "Up to ₹2L coverage",
+				"eligibility": "All Farmers"
+			},
+			"3": {
+				"title": "Soil Health Card Scheme",
+				"category": "Advisory",
+				"status": "Active",
+				"description": "Free soil testing and nutrient recommendations for optimal crop yield",
+				"amount": "Free Service",
+				"eligibility": "All Farmers"
+			},
+			"4": {
+				"title": "KCC - Kisan Credit Card",
+				"category": "Credit",
+				"status": "Active",
+				"description": "Flexible credit facility for agriculture and allied activities",
+				"amount": "Up to ₹3L @ 7%",
+				"eligibility": "All Farmers"
+			},
+			"5": {
+				"title": "PM Kusum Yojana",
+				"category": "Energy",
+				"status": "Active",
+				"description": "Solar powered irrigation and decentralized solar power generation",
+				"amount": "Up to ₹10L subsidy",
+				"eligibility": "Individual/Group Farmers"
+			},
+			"6": {
+				"title": "National Agriculture Market (e-NAM)",
+				"category": "Market Access",
+				"status": "Active",
+				"description": "Online trading platform for agricultural commodities",
+				"amount": "Free Platform",
+				"eligibility": "Registered Farmers"
+			},
+			"7": {
+				"title": "Formation of FPOs Scheme",
+				"category": "Institutional",
+				"status": "Active",
+				"description": "Support for forming and strengthening Farmer Producer Organizations",
+				"amount": "₹18.8L over 5 years",
+				"eligibility": "Farmer Groups"
+			},
+			"8": {
+				"title": "Organic Farming Scheme",
+				"category": "Sustainable Farming",
+				"status": "Active",
+				"description": "Promotion of organic farming through PKVY and organic certification",
+				"amount": "Up to ₹50,000/ha",
+				"eligibility": "Organic Farmers"
+			},
+			"9": {
+				"title": "National Mission on Edible Oils (NMEO-OP)",
+				"category": "Advisory",
+				"status": "Active",
+				"description": "Government support for increasing domestic oilseed production and productivity",
+				"amount": "Subsidy & Advisory Support",
+				"eligibility": "Oilseed Farmers"
+			}
+		}
+	},
+	"sidebar": {
+		"app_name": "Kisan Mitra",
+		"app_tagline": "AI Farm Co-pilot",
+		"dashboard_item": "Dashboard",
+		"dashboard_description": "Farm overview & insights",
+		"crop_planner_item": "Crop Planner",
+		"crop_planner_description": "Simulate crop outcomes",
+		"resources_item": "Resources",
+		"resources_description": "Government schemes",
+		"help_title": "Need Help?",
+		"help_subtitle": "Get personalized farming advice from our AI assistant",
+		"ask_ai": "Ask AI Assistant",
+		"ai_assistant": "AI Assistant",
+		"maintenance_title": "Feature Under Maintenance",
+		"maintenance_message": "This feature is currently under maintenance. We're working hard to bring you an enhanced AI assistant experience. Please check back soon!"
+	}
+}
